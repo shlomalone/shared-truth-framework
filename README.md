@@ -1,8 +1,26 @@
 # Shared Truth
 
-**Explicit, sourced context shared between people and authorized AI assistants.**
+**Shared context across AI platforms—not another chat session.**
 
-Assistants lose context between sessions, disagree about task status, and sometimes turn their own suggestions into supposed facts. Shared Truth keeps a small, inspectable ledger of what was said, who summarized it, what was accepted, and what still conflicts. It is not a promise of universal memory or objective truth.
+You might use Claude to plan, ChatGPT to write, and Gemini to implement. Each can have its own ongoing conversation and subagents, but a decision made in one does not automatically reach the others.
+
+Shared Truth gives authorized assistants a common, inspectable ledger of the decisions, facts and task states you choose to share. It keeps sources, authorship, acceptance and unresolved disagreements visible **without merging your entire conversations**. It is not a promise of universal memory or objective truth.
+
+## A cross-platform example
+
+Consider this hypothetical workflow:
+
+1. **Decide with Claude:** you agree that a demo must work offline. An authorized operator records and accepts that constraint in your private Shared Truth instance.
+2. **Implement with Gemini:** you explicitly give your Gemini agent access to the relevant record or a scoped context packet. It can consult that constraint without needing the Claude conversation.
+3. **Review with ChatGPT:** it proposes a change. The suggestion stays a proposal until an authorized reviewer accepts it; other assistants see the updated decision only when they read the new snapshot.
+
+**Today this uses explicit reads, scoped handoffs and reviewed updates—not automatic synchronization between apps.** Each assistant needs an authorized access path or an intentionally shared packet. This project does not connect your accounts, watch conversations or update another assistant's native memory.
+
+## Why not one long-running orchestrator session?
+
+Keep it if it works for you. An orchestrator coordinates work and subagents inside its own system; Shared Truth coordinates selected knowledge across independent systems. The two approaches complement each other. If all your work stays reliably inside one system, you may not need the cross-platform layer.
+
+The same ledger can also preserve context across sessions, but session recovery is a secondary benefit—not the main purpose.
 
 ## Status
 
