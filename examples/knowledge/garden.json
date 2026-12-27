@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "project": "garden",
+  "title": "Fictional community garden",
+  "revision": 2,
+  "created_at": "2020-01-01T00:00:00+00:00",
+  "records": [
+    {
+      "id": "demo-goal",
+      "project": "garden",
+      "key": "goal",
+      "kind": "decision",
+      "content": "Grow imaginary purple carrots in a fictional courtyard.",
+      "source": "Entirely fictional demonstration request; no real person or project.",
+      "author": "example-assistant",
+      "evidence": "user-stated",
+      "created_at": "2020-01-01T00:00:00+00:00",
+      "observed_at": "2020-01-01T00:00:00+00:00",
+      "verified_at": null,
+      "status": "active",
+      "supersedes": null,
+      "accepted_by": "example-reviewer",
+      "accepted_at": "2020-01-01T00:00:00+00:00"
+    }
+  ],
+  "history": [
+    {
+      "revision": 1,
+      "action": "propose",
+      "record_id": "demo-goal",
+      "actor": "example-assistant",
+      "timestamp": "2020-01-01T00:00:00+00:00"
+    },
+    {
+      "revision": 2,
+      "action": "accept",
+      "record_id": "demo-goal",
+      "actor": "example-reviewer",
+      "timestamp": "2020-01-01T00:00:00+00:00"
+    }
+  ]
+}

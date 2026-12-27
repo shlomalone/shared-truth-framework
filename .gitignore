@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.local/
+/knowledge/
+/context/
+.env
+.framework-lock.json
